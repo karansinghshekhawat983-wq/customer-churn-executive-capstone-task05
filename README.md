@@ -2,8 +2,8 @@
 
 ## Capstone Deliverables
 - **Executive PDF:** `Customer_Churn_Executive_Capstone_Task05.pdf` (uploaded in this repository)
-- **Dashboard Link:** [Add your dashboard / visual chart view link here]
-- **Presentation Recording:** [Add your short presentation recording link here]
+- **Dashboard Link:** https://colab.research.google.com/drive/1CnygBhIYq4eBVOm_ncdLujcXwM6RsUcF?usp=sharing
+- **Presentation Recording:** https://drive.google.com/file/d/1XGT1tuhD_tBN9aAz_d4byzuImmiamueh/view?usp=drivesdk
 
 ## 1. Problem & Decision Context
 Move from descriptive churn reporting to a transparent, explainable `0–100` churn-risk score and risk tiers (`Low Risk`, `Medium Risk`, `High Risk`) on a `15`-customer, `11`-column dataset so retention actions are prioritized without overstating certainty.
